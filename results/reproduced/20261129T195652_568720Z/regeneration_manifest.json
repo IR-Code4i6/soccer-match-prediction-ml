@@ -1,0 +1,43 @@
+{
+  "status": "complete",
+  "python": "3.14.0",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  },
+  "data_sha256": "345832b003603b1c57b50c2dbb9ed1e5d108ca72baaa7f83e0819747730246ef",
+  "source_sha256": {
+    "reproduce.py": "1348ae32916b582630d2f1b366ce6d8eb835963cf12790a40cac92a819bd02fb",
+    "src\\__init__..py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src\\baseline.py": "a2ad54893cad83e1706abefd831a454513d283ca7ef3ecfe020ff3ed8782bee3",
+    "src\\data_pipeline.py": "856a950dab4880ce335b4d1ca9b7d407cda540b6eddae34da70b07ac9a5d1961",
+    "src\\error_analysis.py": "4c8a38da3962f998e8b2394b1a362ba02f8442fc5f79ec6c12285b15438997f1",
+    "src\\experiments.py": "8d304f1859b5f594be0b9ab734980ab3989ea07869115e1e9bda8133e098beb5",
+    "src\\final_evaluation.py": "e859ebca8ebf5b844488ca7f5cfb87bb9530e5a7644336584eb9f0733b41de8d",
+    "src\\neural_network.py": "515c8284113942f9b82ba56b478f26ec057cbd5c61e9c62b40af83f840bd3988",
+    "src\\random_forest.py": "1f590358b22b9b9fe0d36c59ec1275953b86152e50c8b477754b0fc7786706ea",
+    "src\\section46_experiments.py": "7a76fddffc20d19ad543d37a057d020cc88c782393331ec4268b4e3a08269c15",
+    "src\\tuning.py": "b78975a3ce95d54d0077e42f33aaed85d34a151bd25bad3ecbf43072e2cc511d"
+  },
+  "seeds": [
+    42,
+    0,
+    1,
+    2,
+    3
+  ],
+  "feature_group": "C",
+  "window": 10,
+  "full_diagnostics": false,
+  "split_counts": [
+    125,
+    28,
+    27
+  ],
+  "elapsed_seconds": 9.426997000002302
+}

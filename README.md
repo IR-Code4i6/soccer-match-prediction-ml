@@ -101,6 +101,18 @@ The project compares:
 - Matplotlib
 - Seaborn
 
+## Tests
+
+Install the dependencies from `requirements.txt`, then run the unit tests from
+the repository root:
+
+```powershell
+python -m pytest -q
+```
+
+The suite uses synthetic match data and mocks model predictions where possible,
+so it does not retrain the project's full experiments or overwrite result files.
+
 ## Dataset
 
 Source: Football-Data.co.uk
